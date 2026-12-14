@@ -205,7 +205,8 @@ footer { border-top: 1px solid var(--border); padding-top: 14px; color: var(--mu
 @media (min-width: 821px) and (max-height: 680px) {
   .name { font-size: 22px; }
   .role, .affil, .loc { font-size: 13px; margin-bottom: 2px; }
-  .links { margin: 6px 0; }
+  .links { margin: 4px 0; }
+  .links li { margin: 1px 0; }
   .clock { font-size: 13px; }
   .sidebar .avatar { min-height: 80px; }
   .sidebar > .map iframe { height: 90px; }
